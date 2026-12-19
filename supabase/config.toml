@@ -1,0 +1,15 @@
+project_id = "your-project-ref"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+
+[db]
+port = 54322
+
+[functions.emergency]
+verify_jwt = false
+
+[functions.line-webhook]
+verify_jwt = false
